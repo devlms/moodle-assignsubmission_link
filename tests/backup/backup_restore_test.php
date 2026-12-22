@@ -22,6 +22,8 @@ global $CFG;
 require_once($CFG->libdir . '/phpunit/classes/restore_date_testcase.php');
 require_once($CFG->dirroot . '/mod/assign/tests/generator.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\backup_assignsubmission_link_subplugin::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\restore_assignsubmission_link_subplugin::class)]
 /**
  * Backup and restore of link submissions.
  *

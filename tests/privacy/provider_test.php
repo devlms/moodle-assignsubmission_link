@@ -24,6 +24,7 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/mod/assign/tests/generator.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\assignsubmission_link\privacy\provider::class)]
 /**
  * Privacy tests for link submissions.
  *

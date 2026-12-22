@@ -16,6 +16,7 @@
 
 namespace assignsubmission_link;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\assignsubmission_link\link::class)]
 /**
  * Tests for the link rules.
  *

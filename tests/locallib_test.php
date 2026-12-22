@@ -24,6 +24,7 @@ global $CFG;
 require_once($CFG->dirroot . '/mod/assign/tests/generator.php');
 require_once($CFG->dirroot . '/mod/assign/externallib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\assign_submission_link::class)]
 /**
  * Tests for the link submission plugin.
  *
